@@ -1,0 +1,10 @@
+@import './variables.css';
+@import './index.css';
+@import './auth.css';
+@import './dashboard.css';
+@import './tasks.css';
+
+/* Global Workspace Layout wrappers */
+main {
+  margin-top: 10px;
+}
